@@ -118,9 +118,14 @@ Vim operates seamlessly within the terminal, meaning any terminal tricks you kno
 Vim also has its own scripting language, which allows you to automate tasks, create custom commands, and even write entire plugins.\
 There's also macros, registers, marks, argslists and so much more.
 
-There's so much to talk about Vim, but this isn't the place, after all, this is just the basics!\
-I highly recommend [Learn Vim the Smart Way](https://learnvim.irian.to) by Igor Irianto.\
-https://learnvim.irian.to
+There's so much to talk about Vim, but this isn't the place—after all, this is just the basics!
 
-And once you're ready, [VIMod](https://github.com/Hezkore/vimod) is a great way to experience Vim in a more modern way.\
-https://github.com/Hezkore/vimod/wiki
+I highly recommend [Learn Vim the Smart Way](https://learnvim.irian.to) by Igor Irianto.
+
+If you prefer video tutorials, [ThePrimeagen](https://www.youtube.com/@ThePrimeagen) has a YouTube series on using Vim.\
+You can start with [this video](https://www.youtube.com/watch?v=X6AR2RMB5tE&list=PLm323Lc7iSW_wuxqmKx_xxNtJC_hJbQ7R).
+
+And once you're ready, [VIMod](https://github.com/Hezkore/vimod) is a good way to experience Vim in a more modern way.\
+Check out the [VIMod Wiki](https://github.com/Hezkore/vimod/wiki) for more information.
+
+Good luck!
