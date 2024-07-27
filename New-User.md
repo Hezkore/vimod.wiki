@@ -1,0 +1,1 @@
+Welcome new Vim user!
