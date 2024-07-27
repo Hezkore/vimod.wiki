@@ -40,10 +40,9 @@ There are about a bazillion more key combinations to enter modes in different wa
 2. Type `edit` _(or just `e` for short)_, followed by the file name.
 3. Hitting <kbd>Enter</kbd> will open a _buffer_.
 
-There's nothing wrong with calling them files.
-
-Just know that a "Tab" in Vim is not the same as a "Tab" in other text editors.\
-A Vim "Tab" is not a file, but instead a "layout" of one or multiple "windows", which in turn displays a buffer/file.
+One thing to note is that a "Tab" in Vim is not the same as a "Tab" in other text editors.\
+A Vim "Tab" is not a file, but instead a "layout" of one or multiple "windows", which in turn displays a buffer/file.\
+Multiple windows can display the same buffer.
 
 > [!TIP]
 > You can open multiple files by separating them with spaces, e.g., `:e file1.txt file2.txt`.
