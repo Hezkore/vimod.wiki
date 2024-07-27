@@ -1,5 +1,5 @@
 # VIMod
-The core idea is to keep the complexity buried in the configuration, and out of the user's workflow and initial setup.
+The core idea is to keep the complexity buried in the configuration and out of the user's initial setup, while also providing a modern workflow right out of the box.
 
 ## Philosophy
 * Design each component to be self-contained, with both setup and configuration in its own .vim file.
